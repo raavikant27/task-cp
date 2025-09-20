@@ -8,35 +8,60 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Gaming theme - Dark background */
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    /* Cards with gaming aesthetics */
+    --card: 222 47% 15%;
+    --card-foreground: 210 40% 98%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 222 47% 15%;
+    --popover-foreground: 210 40% 98%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Electric blue primary */
+    --primary: 198 100% 55%;
+    --primary-foreground: 222 47% 11%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Purple secondary */
+    --secondary: 261 83% 58%;
+    --secondary-foreground: 210 40% 98%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Darker muted tones */
+    --muted: 222 47% 20%;
+    --muted-foreground: 210 20% 70%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Bright accent colors */
+    --accent: 142 71% 45%;
+    --accent-foreground: 210 40% 98%;
 
-    --destructive: 0 84.2% 60.2%;
+    /* Red for wrong answers */
+    --destructive: 0 84% 60%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Gaming borders */
+    --border: 222 47% 25%;
+    --input: 222 47% 25%;
+    --ring: 198 100% 55%;
 
-    --radius: 0.5rem;
+    --radius: 1rem;
+
+    /* Gaming-specific colors */
+    --electric: 198 100% 55%;
+    --neon-purple: 261 83% 58%;
+    --success-green: 142 71% 45%;
+    --warning-orange: 38 92% 58%;
+    --danger-red: 0 84% 60%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(198 100% 55%), hsl(261 83% 58%));
+    --gradient-card: linear-gradient(145deg, hsl(222 47% 18%), hsl(222 47% 12%));
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%), hsl(120 100% 35%));
+    
+    /* Gaming shadows and glows */
+    --shadow-glow: 0 0 30px hsl(198 100% 55% / 0.3);
+    --shadow-card: 0 10px 30px hsl(222 47% 5% / 0.5);
+    --shadow-success: 0 0 20px hsl(142 71% 45% / 0.4);
 
     --sidebar-background: 0 0% 98%;
 
